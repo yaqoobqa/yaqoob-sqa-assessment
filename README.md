@@ -1,4 +1,4 @@
-# SoftAims — Senior SQA Engineer Technical Assessment
+# Technical Assessment
 
 Playwright + TypeScript solution for the Restful-Booker assessment.
 
