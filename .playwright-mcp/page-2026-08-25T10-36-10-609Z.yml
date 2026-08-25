@@ -1,0 +1,26 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - navigation [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link "Restful Booker Platform Demo" [ref=f1e6] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f1e7]:
+          - list
+          - list [ref=f1e8]:
+            - listitem [ref=f1e9]:
+              - link "Front Page" [ref=f1e10] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f1e11]:
+              - button "Logout" [ref=f1e12] [cursor=pointer]
+    - generic [ref=f1e18]:
+      - heading "Login" [level=2] [ref=f1e20]
+      - generic [ref=f1e22]:
+        - generic [ref=f1e23]:
+          - generic [ref=f1e24]: Username
+          - textbox "Username" [ref=f1e25]:
+            - /placeholder: Enter username
+        - generic [ref=f1e26]:
+          - generic [ref=f1e27]: Password
+          - textbox "Password" [ref=f1e28]
+        - button "Login" [ref=f1e29] [cursor=pointer]
+  - alert [ref=f1e31]
